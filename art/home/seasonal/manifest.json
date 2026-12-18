@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "original": true,
+  "reviewStatus": "engineering-unreviewed",
+  "sampling": "nearest",
+  "sourceTileSize": 48,
+  "scale": 2,
+  "anchor": {
+    "x": 48,
+    "y": 88
+  },
+  "atlases": {
+    "furniture": {
+      "file": "furniture.png",
+      "width": 576,
+      "height": 384,
+      "columns": 6,
+      "rows": 4
+    },
+    "directions": {
+      "file": "directions.png",
+      "width": 288,
+      "height": 96,
+      "columns": 3,
+      "rows": 1
+    }
+  },
+  "frames": {
+    "blossom-tree": {
+      "file": "furniture.png",
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96
+    },
+    "flower-arch": {
+      "file": "furniture.png",
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96
+    },
+    "spring-basket": {
+      "file": "furniture.png",
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96
+    },
+    "spring-swing": {
+      "file": "furniture.png",
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96
+    },
+    "butterfly-decor": {
+      "file": "furniture.png",
+      "x": 384,
+      "y": 0,
+      "width": 96,
+      "height": 96
+    },
+    "spring-house": {
+      "file": "furniture.png",
+      "x": 480,
+      "y": 0,
+      "width": 96,
+      "height": 96
+    },
+    "lotus-pond": {
+      "file": "furniture.png",
+      "x": 0,
+      "y": 96,
+      "width": 96,
+      "height": 96
+    },
+    "sunshade": {
+      "file": "furniture.png",
+      "x": 96,
+      "y": 96,
+      "width": 96,
+      "height": 96
+    },
+    "beach-chair": {
+      "file": "furniture.png",
+      "x": 192,
+      "y": 96,
+      "width": 96,
+      "height": 96
+    },
+    "splash-fountain": {
+      "file": "furniture.png",
+      "x": 288,
+      "y": 96,
+      "width": 96,
+      "height": 96
+    },
+    "sunflower-bed": {
+      "file": "furniture.png",
+      "x": 384,
+      "y": 96,
+      "width": 96,
+      "height": 96
+    },
+    "summer-house": {
+      "file": "furniture.png",
+      "x": 480,
+      "y": 96,
+      "width": 96,
+      "height": 96
+    },
+    "red-maple": {
+      "file": "furniture.png",
+      "x": 0,
+      "y": 192,
+      "width": 96,
+      "height": 96
+    },
+    "pumpkin-lantern": {
+      "file": "furniture.png",
+      "x": 96,
+      "y": 192,
+      "width": 96,
+      "height": 96
+    },
+    "harvest-basket": {
+      "file": "furniture.png",
+      "x": 192,
+      "y": 192,
+      "width": 96,
+      "height": 96
+    },
+    "wood-cart": {
+      "file": "furniture.png",
+      "x": 288,
+      "y": 192,
+      "width": 96,
+      "height": 96
+    },
+    "scarecrow": {
+      "file": "furniture.png",
+      "x": 384,
+      "y": 192,
+      "width": 96,
+      "height": 96
+    },
+    "autumn-house": {
+      "file": "furniture.png",
+      "x": 480,
+      "y": 192,
+      "width": 96,
+      "height": 96
+    },
+    "snow-cedar": {
+      "file": "furniture.png",
+      "x": 0,
+      "y": 288,
+      "width": 96,
+      "height": 96
+    },
+    "snowman": {
+      "file": "furniture.png",
+      "x": 96,
+      "y": 288,
+      "width": 96,
+      "height": 96
+    },
+    "fireplace": {
+      "file": "furniture.png",
+      "x": 192,
+      "y": 288,
+      "width": 96,
+      "height": 96
+    },
+    "warm-house": {
+      "file": "furniture.png",
+      "x": 288,
+      "y": 288,
+      "width": 96,
+      "height": 96
+    },
+    "warm-lamp": {
+      "file": "furniture.png",
+      "x": 384,
+      "y": 288,
+      "width": 96,
+      "height": 96
+    },
+    "winter-wreath": {
+      "file": "furniture.png",
+      "x": 480,
+      "y": 288,
+      "width": 96,
+      "height": 96
+    },
+    "flower-arch:side": {
+      "file": "directions.png",
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96
+    },
+    "beach-chair:side": {
+      "file": "directions.png",
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96
+    },
+    "wood-cart:side": {
+      "file": "directions.png",
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96
+    }
+  }
+}

@@ -1,0 +1,503 @@
+{
+  "objects": 40,
+  "atlas": [
+    768,
+    480
+  ],
+  "terrain": [
+    128,
+    128
+  ],
+  "birds": 25,
+  "birdStrip": [
+    384,
+    48
+  ],
+  "poses": [
+    "idle",
+    "blink",
+    "walkA",
+    "walkB",
+    "flapA",
+    "flapB",
+    "preen",
+    "sleep"
+  ],
+  "protectedFiles": 121,
+  "protectedHashesUnchanged": true,
+  "checks": [
+    {
+      "id": "budgie-green",
+      "idleExact": true,
+      "changedPixels": [
+        0,
+        16,
+        63,
+        53,
+        117,
+        116,
+        330,
+        34
+      ]
+    },
+    {
+      "id": "budgie-sky",
+      "idleExact": true,
+      "changedPixels": [
+        0,
+        14,
+        63,
+        53,
+        115,
+        112,
+        282,
+        29
+      ]
+    },
+    {
+      "id": "budgie-hagoromo",
+      "idleExact": true,
+      "changedPixels": [
+        0,
+        14,
+        63,
+        53,
+        115,
+        106,
+        298,
+        29
+      ]
+    },
+    {
+      "id": "budgie-albino",
+      "idleExact": true,
+      "changedPixels": [
+        0,
+        12,
+        55,
+        46,
+        113,
+        95,
+        245,
+        26
+      ]
+    },
+    {
+      "id": "budgie-golden",
+      "idleExact": true,
+      "changedPixels": [
+        0,
+        14,
+        63,
+        52,
+        114,
+        103,
+        276,
+        29
+      ]
+    },
+    {
+      "id": "lovebird-green",
+      "idleExact": true,
+      "changedPixels": [
+        0,
+        25,
+        73,
+        74,
+        102,
+        106,
+        345,
+        39
+      ]
+    },
+    {
+      "id": "lovebird-yellow",
+      "idleExact": true,
+      "changedPixels": [
+        0,
+        22,
+        73,
+        72,
+        89,
+        71,
+        238,
+        34
+      ]
+    },
+    {
+      "id": "lovebird-ink-silver",
+      "idleExact": true,
+      "changedPixels": [
+        0,
+        22,
+        73,
+        74,
+        92,
+        71,
+        254,
+        34
+      ]
+    },
+    {
+      "id": "lovebird-violet-isabel",
+      "idleExact": true,
+      "changedPixels": [
+        0,
+        18,
+        73,
+        74,
+        92,
+        97,
+        238,
+        30
+      ]
+    },
+    {
+      "id": "lovebird-turquoise-isabel",
+      "idleExact": true,
+      "changedPixels": [
+        0,
+        18,
+        73,
+        74,
+        92,
+        97,
+        238,
+        30
+      ]
+    },
+    {
+      "id": "cockatiel-grey",
+      "idleExact": true,
+      "changedPixels": [
+        0,
+        4,
+        55,
+        47,
+        117,
+        118,
+        261,
+        18
+      ]
+    },
+    {
+      "id": "cockatiel-lutino",
+      "idleExact": true,
+      "changedPixels": [
+        0,
+        4,
+        62,
+        43,
+        117,
+        108,
+        249,
+        18
+      ]
+    },
+    {
+      "id": "cockatiel-pearl",
+      "idleExact": true,
+      "changedPixels": [
+        0,
+        4,
+        55,
+        47,
+        117,
+        118,
+        262,
+        18
+      ]
+    },
+    {
+      "id": "cockatiel-charcoal",
+      "idleExact": true,
+      "changedPixels": [
+        0,
+        4,
+        55,
+        47,
+        117,
+        109,
+        212,
+        15
+      ]
+    },
+    {
+      "id": "cockatiel-pied",
+      "idleExact": true,
+      "changedPixels": [
+        0,
+        4,
+        44,
+        38,
+        117,
+        118,
+        261,
+        18
+      ]
+    },
+    {
+      "id": "conure-green",
+      "idleExact": true,
+      "changedPixels": [
+        0,
+        19,
+        95,
+        76,
+        106,
+        100,
+        291,
+        34
+      ]
+    },
+    {
+      "id": "conure-pineapple",
+      "idleExact": true,
+      "changedPixels": [
+        0,
+        20,
+        88,
+        65,
+        109,
+        116,
+        356,
+        38
+      ]
+    },
+    {
+      "id": "conure-moon",
+      "idleExact": true,
+      "changedPixels": [
+        0,
+        19,
+        65,
+        56,
+        106,
+        100,
+        294,
+        34
+      ]
+    },
+    {
+      "id": "conure-turquoise",
+      "idleExact": true,
+      "changedPixels": [
+        0,
+        19,
+        65,
+        56,
+        106,
+        100,
+        291,
+        34
+      ]
+    },
+    {
+      "id": "conure-suncheek",
+      "idleExact": true,
+      "changedPixels": [
+        0,
+        20,
+        59,
+        51,
+        106,
+        100,
+        345,
+        37
+      ]
+    },
+    {
+      "id": "monk-green",
+      "idleExact": true,
+      "changedPixels": [
+        0,
+        15,
+        55,
+        54,
+        107,
+        113,
+        290,
+        31
+      ]
+    },
+    {
+      "id": "monk-blue",
+      "idleExact": true,
+      "changedPixels": [
+        0,
+        15,
+        55,
+        54,
+        100,
+        78,
+        245,
+        31
+      ]
+    },
+    {
+      "id": "monk-yellow",
+      "idleExact": true,
+      "changedPixels": [
+        0,
+        14,
+        75,
+        63,
+        100,
+        77,
+        237,
+        32
+      ]
+    },
+    {
+      "id": "monk-violet",
+      "idleExact": true,
+      "changedPixels": [
+        0,
+        15,
+        55,
+        54,
+        100,
+        78,
+        245,
+        31
+      ]
+    },
+    {
+      "id": "monk-white",
+      "idleExact": true,
+      "changedPixels": [
+        0,
+        14,
+        75,
+        63,
+        100,
+        77,
+        237,
+        32
+      ]
+    }
+  ],
+  "hashes": {
+    "public/art/ART_SOURCES.md": "bf9f10d1b31429536ce0e01835fdd0090fdc443f2153d8f901066d37dea99c2e",
+    "public/art/cards-contact-sheet.png": "7a5ca8f61a67b35472c042e3168b935fb2bb94c0510af2efbfbab27a624d0433",
+    "public/art/cards/apple.png": "e6c2e320cae3f08d1612a665406f08b309a965c4d31af242d37c7c9f4b909f7d",
+    "public/art/cards/budgie.png": "876e651d36c53597ebfbd638707197714531f1fbc5409500b4745e8ac9e0e61f",
+    "public/art/cards/cockatiel.png": "d023f56c336d1df860c1b70d350f543563e91b40a1c68906406ec2e6f6e85c32",
+    "public/art/cards/conure.png": "feddfc9376294ee099654ae8c4ba4616fd8e1a6176f366a5b48ed6357a047a97",
+    "public/art/cards/corn.png": "b0ceec2cb941a3ae02b9ed343b36aaaef67dfb1698801582f6f77150b46f08ed",
+    "public/art/cards/lovebird.png": "e7ee52d12bba6d819529c1240112eb28c1dcad287c856f6233078b6736103339",
+    "public/art/cards/millet.png": "ba7fa2090bc9cee4ef2bf93296ada23087bdafaf77e521ddef4dd869331d0a40",
+    "public/art/cards/monk.png": "442b4a62d78b6af681222a21a6620e47a3b907bd714e7f68fb914c2e113f3d68",
+    "public/art/cards/peanut.png": "555a6783bbe10ad8fab2477a672b49fce12cdc0ab417aab82a3243432e729a55",
+    "public/art/cards/seed.png": "13d34fe341905ea63b438640fadfa9fdc5247ec68d09b9b0fcb3d795407c1b82",
+    "public/art/collection/blink-contact-sheet.png": "76e31814c4cc1e5fe29437fa0e674589066c622ac9b39f830e56ab4d3a6a61b0",
+    "public/art/collection/budgie-albino-blink.png": "7343a99cd0d1261dbb8d6a544def59f2ab8559439c1c7c3a87b846305dcc1c16",
+    "public/art/collection/budgie-albino.png": "8029408bae2cf587351efed444cb9ddfceb3b861b0507aba063ad0f5726edf4a",
+    "public/art/collection/budgie-golden-blink.png": "5ef566d052fc0804b6e162df2f9e89470ac232119add7fc07123aa16090a87b8",
+    "public/art/collection/budgie-golden.png": "9b0f54af5cd3e0a04dcfd22d2671dc48a82b5c09d07cc814aaea152f17c64fb7",
+    "public/art/collection/budgie-green-blink.png": "a6265c9c9293f98515b4b8cff4e87c8a7ec99e3256d41cbd6de48e07ae830eac",
+    "public/art/collection/budgie-hagoromo-blink.png": "40156011d4109ba838c0c758228d35159d485436dc09e4030d0ca7e318b7fb5f",
+    "public/art/collection/budgie-hagoromo.png": "a3890d62a66275935043713d696e664288bb2c748b9f331ccde9ab3796163641",
+    "public/art/collection/budgie-sky-blink.png": "37df9c9ca4a04ea4ef80956b9f048b1f50262da686954892debae3df9a5cc897",
+    "public/art/collection/budgie-sky.png": "f01b93ea957db100df4027f9aabe0f18dd248d26752d2436ddd6079dcebb6142",
+    "public/art/collection/cockatiel-charcoal-blink.png": "74c10641283eb84fa7d8006120bdac67f506b3f271a331e3fb9213f554a95b86",
+    "public/art/collection/cockatiel-charcoal.png": "e11e49bc445144108456839700029a93a623a25c1010e8e89d22c2be8e425767",
+    "public/art/collection/cockatiel-grey-blink.png": "2ac5cf927d28057f6dd979312095d55a14cb29304dfb236034183a7b76577062",
+    "public/art/collection/cockatiel-lutino-blink.png": "6058645de8c6b7aa7886c0a86748cb3e77419547a0d276909b918c46e0665753",
+    "public/art/collection/cockatiel-lutino.png": "b24d518c75006ea17b748ffcee1458d991c30988f2427500f52591e2262c8220",
+    "public/art/collection/cockatiel-pearl-blink.png": "9436878f8be40fc1f27e1321409b2f53e27284d4b37f7ced81f1a366e463e7c7",
+    "public/art/collection/cockatiel-pearl.png": "1b62be0bfc2d8c3c01e360a64c58b6c438f36bd62ff46c1a80de1fe46bc3fdd3",
+    "public/art/collection/cockatiel-pied-blink.png": "55bb3a209ef7a2915445524a155fa800c1abf502344d014f695a6405c6f42afc",
+    "public/art/collection/cockatiel-pied.png": "afc677666ffb1cff61e6328f24c001a843014763051143aca5f486514b982ff3",
+    "public/art/collection/contact-sheet.png": "867ac2fe4914cc51fb7e2c8e766754ac099552c89f630c5dff0a5cd57ab6d5a1",
+    "public/art/collection/contact-sheet.svg": "a03b65a9111345b3b68249bad7bf0fafe6575d978cf4b66e40663bf8074d69f7",
+    "public/art/collection/conure-green-blink.png": "ee5945a02f62f49e4869f2d4423ae021610a38cc255c15ea854e272dacac1311",
+    "public/art/collection/conure-green.png": "e9428cdd13148989cdb2e523af3aa689999d02c48727d8df18e784608c57c971",
+    "public/art/collection/conure-moon-blink.png": "a733ccf8a3586c0a5f761c2776094dc0373d7d6f454047b7e25e0d459f58e65f",
+    "public/art/collection/conure-moon.png": "9caeaef927753144e512b6fac55071abf5b9c08eb47b39520823305b8bf04df2",
+    "public/art/collection/conure-pineapple-blink.png": "43de3791961aed45391858b591c9e569acd49f10cd2b5473101ee3ab11b66782",
+    "public/art/collection/conure-suncheek-blink.png": "c9604eee79a84aa2e7a7b96712777e34eebc22763aa5445d393f2b5980b54a02",
+    "public/art/collection/conure-suncheek.png": "80dd28ba1215daf4a4c2431e6cfd2b88f41486135a6309bfa14dbb4d58c30a44",
+    "public/art/collection/conure-turquoise-blink.png": "b67cfabdf50211744e1ee8eaaadbb7ca4d42409e86effa7ed28898b8c88ef0cb",
+    "public/art/collection/conure-turquoise.png": "f1d42062ce914c956f630285434b6e9d8f92e62a42186a8e69a6f08497cc4fa5",
+    "public/art/collection/lovebird-green-blink.png": "5fe10fab4781114c9b7a1f5dbd6b9f48b9b9db2fe3667d59521318d1f25852ed",
+    "public/art/collection/lovebird-ink-silver-blink.png": "ea3b73158c6d7ab86086cd3548303240d9ebfd82674cccd9e5421d5089d92cc2",
+    "public/art/collection/lovebird-ink-silver.png": "c7da94d538570d648070308f01f7ad27b73edbe97cb0321cdccef3c9504a90bc",
+    "public/art/collection/lovebird-turquoise-isabel-blink.png": "f51f993db1072e8669301cf2b0e5d40831c9559346f98de238fe4aa6ea5d9402",
+    "public/art/collection/lovebird-turquoise-isabel.png": "dd49c34f7d518f38d7ad3a86383d38be22cc357325b52e76b75fa5ecc1b697c4",
+    "public/art/collection/lovebird-violet-isabel-blink.png": "e484024712c684f085d4a4d1ff38718486e29a54cf73b7545fed61332738db3f",
+    "public/art/collection/lovebird-violet-isabel.png": "0bba79cc9ad225bc292f210d2a933567d7befaac4594292741ff8d007c897493",
+    "public/art/collection/lovebird-yellow-blink.png": "5404c36a21d8a15d82d6027c9145a53efb5a09a33819a94e15f779319d0df31f",
+    "public/art/collection/lovebird-yellow.png": "9e6d758ac31c4f122d7e32db90672294a18f5ff774a62c4ee6bc5c3b6780f545",
+    "public/art/collection/monk-blue-blink.png": "0836932ab3226d9e1e3101f4e7da6fd534775d0df32946dc6066f818729b3d4b",
+    "public/art/collection/monk-blue.png": "9943f365c10690b59806c7972358686454494fe3d9bdab7dac8b654535a3adf2",
+    "public/art/collection/monk-green-blink.png": "2423df63cce0d15462a97f666820df0fa2179002c54d0025931b2997a23bb91b",
+    "public/art/collection/monk-violet-blink.png": "98285d8af77900715dccf55b080f645cd301f7d479626e886af5b31e508e7457",
+    "public/art/collection/monk-violet.png": "571bd9809903d90cde10b21e084094f2b7b95d0d744ed58f7c0cbdbe37ab8fba",
+    "public/art/collection/monk-white-blink.png": "8c70dc067b3f18b46e408bda57fca70765a5e36a79e345ae8060116c5e8e8f39",
+    "public/art/collection/monk-white.png": "b174609bea66f024efc16b839bfa2a9217a97fef59f2872c49d64b792baa26c3",
+    "public/art/collection/monk-yellow-blink.png": "1239013b9abe1c8b2738b10a93069054bc8f85c338ea9aade7d578f125a77285",
+    "public/art/collection/monk-yellow.png": "6a5aaeb3cdb53aabe92ae30b0044dc14fa233ed47d6308d0ca481f49ea8edfb7",
+    "public/art/faces/apple.png": "3210afcc5b8385e6c2371707650b72bbc986797375a0a029221f6804b5d84bbb",
+    "public/art/faces/budgie.png": "c2d658953be647bb4ef5b58957d61f392cf4fa8066a2325b1d34731c948dcfce",
+    "public/art/faces/cockatiel.png": "b71283d5496a5e4691b832a3444d16589bc2feef25f48f7024ef4bdee9aec347",
+    "public/art/faces/conure.png": "a8e3f40c68bbd919b9e4009627afef4c1792ed43187538d82bdd154d74011297",
+    "public/art/faces/corn.png": "7bd0ba995140c893bc41639cc9c164063d1c0d80461f97a8d8a0c2b2fd357108",
+    "public/art/faces/lovebird.png": "9fa0fd4d76917360404a70a375e36472e56f0f64fe4f7bb7bb01c451c047ae41",
+    "public/art/faces/millet.png": "abbfeb35721f56958db196e8e72f45b6c6e4a31ad35e30b64c6596a11ab06af2",
+    "public/art/faces/monk.png": "1a382ca70cfd69c5ce1eaab2be52a7e8248324c18b66210686680e301da962c7",
+    "public/art/faces/peanut.png": "78004520d6f67f5f5fea05f259fa7f7fa70ac1ed87e303dda13b2ca59e7e8e24",
+    "public/art/faces/seed.png": "9a71783915da614a2f0fec23d6cdc02004567313d988d32977540ecb37b00cf4",
+    "public/art/garden-portrait.png": "63ad96a2ed1f1bf6a6b193a8f3680b41d550fffb78f164223247968a4bc35861",
+    "public/art/garden.png": "b36631acfa041829f41594e20bb43ebec7c797ac62903ff2a88702d7f7c9104c",
+    "public/art/logo-compact.png": "3cf9e9bb0b68cb2a910d0dc4ed4deec18c6847a2dc05a7fdbad1c0db4090ff79",
+    "public/art/logo.png": "8b3182bf7c043ade57fa108c00f8f0a938daa77b10957069d60329e48467d92a",
+    "public/art/mascot-blink.png": "29ea297d0110d8b0c6e595731f98a8394751e62e646b85c2968a562d1c07ea05",
+    "public/art/mascot-flap.png": "eb290f3f0cee0c6074431a0cbdd09f25237fc54157edd4c5a36bd79c3b92919f",
+    "public/art/mascot-happy.png": "7e0b6a11380a0da5739a46ff137613239c03f52c097cbafc24aa01045471e9c0",
+    "public/art/mascot-idle.png": "6e8dee8ac9f387a8853471e2de3d725d6e998e57375a8be6cb96b6e916bb717b",
+    "public/art/mascot-sad.png": "66c7defa32c5df6fb8c165e313c642b4182309c69018448277f8ef8f9bffb111",
+    "public/art/mascot-tilt.png": "fd4da192f5cb0ab8dbaddb02055a1550d2aa81d0b57a49a13f3cb4ff14bd2766",
+    "public/art/parrots-preview.png": "6cfb8a6651fd9b47fb52cd19882620ea915b08e5ab73424a89fe9e0e10b35883",
+    "public/art/source/PROMPT.md": "c70d4deda76bc3ef48a7b987f3310c4c8a56fbadfad26dcfbfb22d8c37d41fac",
+    "public/art/source/approved-parrots-review.png": "69b4901e02a06e9fac4297af3c2d378d1ded23442d21b1061064f355b817a1c6",
+    "public/art/source/approved-parrots-transparent.png": "08cfab8ffa0fc1eb115e7833d95e5b9d1417f1dfb7b9c3fa9dc1b42a30f96f42",
+    "public/art/ui/back.png": "0f44e5888f4fa5c760cada61e45406cccb9ff62a8fa58e7a85adc5e79fe992d7",
+    "public/art/ui/help.png": "2153c7de307b96f5bdc4b717ec1161ac2e03b104cb379063bf51a215f7301d25",
+    "public/art/ui/pause.png": "76ff791ac720b8adee44501b462871a68149ca280c3849f1d290d74933472b83",
+    "public/art/ui/play.png": "b3f75fa83c151ecedb5a0c221d0db417eef22e4fb96c298d22f79378fc12c970",
+    "public/art/ui/remove.png": "50feb16794137af52f78c54d4875df12e1f0c2ccefa280e7c3c945668c69cf09",
+    "public/art/ui/restart.png": "7fdcbd5bb9eeea845b9bbfa8286df58c3fdc39bd14f1d0b62e614438966b97d0",
+    "public/art/ui/settings.png": "ee179efe3bc3841e995417c19dc035eade3c06920bf63865dcb1062d212305e8",
+    "public/art/ui/shuffle.png": "f2d3f2b8b497bf8875056733ede9d2234170b8564320bade83e6525110af882a",
+    "public/art/ui/star.png": "200742e443575f3ac6fc31e092a36fb82e96061d8f40edeaba7c839e53cc8cbe",
+    "public/art/ui/undo.png": "00e7750dddbce659c78ab158bf20a1d136cc620e739e4f1a4d240fbf5de7a818",
+    "public/audio/AUDIO_SOURCES.md": "71bbedcdb78b6aba4783f5d65cd873ced0fbe526c5183c8bdd8f975936884a27",
+    "public/audio/card-sounds-demo.wav": "d1d71a8614173e3342a20935c488718465f3fc3267e7684aefe71a211112bbb8",
+    "public/audio/cards/apple.wav": "0fda54376a88b6acc599a8ed68a5e49c3f458d225f29510d8724cfa510be3a00",
+    "public/audio/cards/budgie.wav": "6bad68b8ecec128fe70294d4069960dcfaa47036463b81920b86001ba610f17b",
+    "public/audio/cards/cockatiel.wav": "ebc51090bf226640c0f1879251d03731cb32e2bf4fd619185264df13e2d25999",
+    "public/audio/cards/conure.wav": "fc73e2305abc825be1038907f44af8658acfa44cc0886b027509fd03d39915fa",
+    "public/audio/cards/corn.wav": "f278fd3530f0a69da2b24553439819a6389bdfb35a13be06b863c4e2f55cb876",
+    "public/audio/cards/lovebird.wav": "fc9f0f43c7831aba017bf0a00d719225b558e1d437181f5452c13cdc9b963bc1",
+    "public/audio/cards/millet.wav": "8a15b4fc89a07cfe5dd18fe8bab168828d964f54b2e69b441d5d2524082873f4",
+    "public/audio/cards/monk.wav": "e034179279cb2fa44ff769645aa481751ad0ca69a6b54ede4306402ba4847942",
+    "public/audio/cards/peanut.wav": "ddb6ab8d71723402fd779eb08b5e0aaf2a491f896da34a11a731ac3a821a8a0c",
+    "public/audio/cards/seed.wav": "9ddfdd50e1bd8b9a1dc3bea41d400219780bf9c1d7553ca0129a7ff1ffa41042",
+    "public/audio/credits.html": "9063c70bdf807b2d07523f8ec340312a1a78d9e48420cc350b71dc507e42ff33",
+    "public/audio/edits.json": "a1341d6c593fbc2055ae9d00d50154f826af85a8f3ac72b4faeeae2be23351ad",
+    "public/audio/originals/apple.mp3": "95a330ee74e126ed2578488fdc97869362620fbff17e3c04ab8b440ffffe975c",
+    "public/audio/originals/budgie.mp3": "9721a5f72198c8b9820b8f1e5a700eaf2df46b2ebf9c6815d2e65dff374b96f3",
+    "public/audio/originals/cockatiel.ogg": "7c58011018265fde0aaf48ae9aea6c207e21dc565ca4b23ec43c38321f5f91c7",
+    "public/audio/originals/conure.mp3": "f7d06e2155a8b227accd5269e7e6f1e234f787305c6e03f25258a07719bdff99",
+    "public/audio/originals/corn.mp3": "80d38466b9f25d0c224a88ba42be5d94023ff87790b2d0c5769a269d45b6a846",
+    "public/audio/originals/lovebird.mp3": "6b791e8f519cc4a44095f9cfcdbd0241c0aaa130c865840c20feec743996eeba",
+    "public/audio/originals/millet.mp3": "97f26d518f1f66567aacb348e882523b11bbb2c6f48ae5aaa25658d02874b735",
+    "public/audio/originals/monk.mp3": "d55c25f2be7bc18719edd4d38a0286b3441edb2458cd467a4c968cdd7fed3563",
+    "public/audio/originals/peanut.mp3": "a12bfbbd8fed642cb33b774137349d3b19347a5568dbf8147c409dc4e12478a4",
+    "public/audio/originals/seed.mp3": "2150304fd11acf88f82fca6709997fe145edf096c1ddc378b7afd8e4da68a4c8",
+    "public/audio/sources.json": "59d7b2501b1225e6867a8a6565dcefba5eafdab5c46e01ce756f32b65f9b1ae5",
+    "src/art/approvedBirds.json": "9028d2fde228449934dbccc845dfe22ea83669ef50f7841e512b3c08c5d86475",
+    "src/art/approvedCollectionBirds.json": "2073958bb4d7af52c4d33fba72d0d3eb5d9b04bf8d323bfc3a253c16a4b69867"
+  }
+}

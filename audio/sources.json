@@ -1,0 +1,102 @@
+[
+  {
+    "id": "budgie",
+    "species": "Melopsittacus undulatus",
+    "author": "squashy555",
+    "source": "https://freesound.org/people/squashy555/sounds/240100/",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "虎皮鹦鹉实录",
+    "downloadUrl": "https://cdn.freesound.org/previews/240/240100_1149179-hq.mp3",
+    "changes": "截取短段、单声道22050Hz、180Hz高通、8ms淡入/25ms淡出、电平归一，不变调；时间与SHA256见edits.json；软限幅tanh控制峰值"
+  },
+  {
+    "id": "lovebird",
+    "species": "Agapornis roseicollis",
+    "author": "Damien Wallace",
+    "source": "https://www.inaturalist.org/observations/388386834",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "桃脸牡丹实录",
+    "downloadUrl": "https://static.inaturalist.org/sounds/2104927.mp3?1785906436",
+    "changes": "截取短段、单声道22050Hz、180Hz高通、8ms淡入/25ms淡出、电平归一，不变调；时间与SHA256见edits.json；软限幅tanh控制峰值"
+  },
+  {
+    "id": "cockatiel",
+    "species": "Nymphicus hollandicus",
+    "author": "ZooFari",
+    "source": "https://commons.wikimedia.org/wiki/File:Nymphicus_hollandicus_call.ogg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "note": "玄凤实录",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Nymphicus_hollandicus_call.ogg",
+    "changes": "截取短段、单声道22050Hz、180Hz高通、8ms淡入/25ms淡出、电平归一，不变调；时间与SHA256见edits.json；软限幅tanh控制峰值"
+  },
+  {
+    "id": "conure",
+    "species": "Pyrrhura molinae",
+    "author": "Hans Lütgens / Museum für Naturkunde Berlin",
+    "source": "https://suche.tierstimmenarchiv.de/search/showdetails.html?unique_identifier=TSA%3APyrrhura_molinae_Lue_54_1_1",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+    "note": "绿颊锥尾鹦鹉实录；由Birdivi镜像获取，原站连接超时",
+    "downloadUrl": "https://birdivi.com/assets/audio/bv-nt-208-voice.mp3",
+    "changes": "截取短段、单声道22050Hz、180Hz高通、8ms淡入/25ms淡出、电平归一，不变调；时间与SHA256见edits.json；软限幅tanh控制峰值"
+  },
+  {
+    "id": "monk",
+    "species": "Myiopsitta monachus",
+    "author": "Vincent Mia Edie Verheyen",
+    "source": "https://www.inaturalist.org/observations/342404220",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "和尚鹦鹉实录",
+    "downloadUrl": "https://static.inaturalist.org/sounds/1801494.mp3?1773226657",
+    "changes": "截取短段、单声道22050Hz、180Hz高通、8ms淡入/25ms淡出、电平归一，不变调；时间与SHA256见edits.json；软限幅tanh控制峰值"
+  },
+  {
+    "id": "peanut",
+    "species": null,
+    "author": "toddcircle",
+    "source": "https://freesound.org/people/toddcircle/sounds/443888/",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "坚果碎壳实录拟音；不是宣称花生原声",
+    "downloadUrl": "https://cdn.freesound.org/previews/443/443888_9133009-hq.mp3",
+    "changes": "截取短段、单声道22050Hz、180Hz高通、8ms淡入/25ms淡出、电平归一，不变调；时间与SHA256见edits.json；软限幅tanh控制峰值"
+  },
+  {
+    "id": "seed",
+    "species": null,
+    "author": "pepotx",
+    "source": "https://freesound.org/people/pepotx/sounds/466620/",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "嗑葵花籽实录",
+    "downloadUrl": "https://cdn.freesound.org/previews/466/466620_5591146-hq.mp3",
+    "changes": "截取短段、单声道22050Hz、180Hz高通、8ms淡入/25ms淡出、电平归一，不变调；时间与SHA256见edits.json；软限幅tanh控制峰值"
+  },
+  {
+    "id": "millet",
+    "species": null,
+    "author": "Throndronis",
+    "source": "https://freesound.org/people/Throndronis/sounds/799515/",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "摇动容器内米粒实录，替代小米穗沙沙声",
+    "downloadUrl": "https://cdn.freesound.org/previews/799/799515_14610131-hq.mp3",
+    "changes": "截取短段、单声道22050Hz、180Hz高通、8ms淡入/25ms淡出、电平归一，不变调；时间与SHA256见edits.json；软限幅tanh控制峰值"
+  },
+  {
+    "id": "apple",
+    "species": null,
+    "author": "Anthousai",
+    "source": "https://freesound.org/people/Anthousai/sounds/398756/",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "咬苹果实录",
+    "downloadUrl": "https://cdn.freesound.org/previews/398/398756_5923045-hq.mp3",
+    "changes": "截取短段、单声道22050Hz、180Hz高通、8ms淡入/25ms淡出、电平归一，不变调；时间与SHA256见edits.json；软限幅tanh控制峰值"
+  },
+  {
+    "id": "corn",
+    "species": null,
+    "author": "misjoc",
+    "source": "https://freesound.org/people/misjoc/sounds/399078/",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "手指敲击衣服模拟爆米花，属于实录拟音，不是烹饪原声",
+    "downloadUrl": "https://cdn.freesound.org/previews/399/399078_3372256-hq.mp3",
+    "changes": "截取短段、单声道22050Hz、180Hz高通、8ms淡入/25ms淡出、电平归一，不变调；时间与SHA256见edits.json；软限幅tanh控制峰值"
+  }
+]

@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "season": "summer",
+  "original": true,
+  "reviewStatus": "engineering-unreviewed",
+  "anchor": {
+    "x": 48,
+    "y": 88
+  },
+  "sampling": "nearest",
+  "atlases": {
+    "ground": {
+      "file": "ground.png",
+      "width": 128,
+      "height": 128,
+      "sourceTileSize": 32,
+      "scale": 1,
+      "frames": {
+        "grass-0": {
+          "x": 0,
+          "y": 0,
+          "width": 32,
+          "height": 32
+        },
+        "grass-1": {
+          "x": 32,
+          "y": 0,
+          "width": 32,
+          "height": 32
+        },
+        "grass-2": {
+          "x": 64,
+          "y": 0,
+          "width": 32,
+          "height": 32
+        },
+        "grass-3": {
+          "x": 96,
+          "y": 0,
+          "width": 32,
+          "height": 32
+        },
+        "road-0": {
+          "x": 0,
+          "y": 32,
+          "width": 32,
+          "height": 32
+        },
+        "road-1": {
+          "x": 32,
+          "y": 32,
+          "width": 32,
+          "height": 32
+        },
+        "road-2": {
+          "x": 64,
+          "y": 32,
+          "width": 32,
+          "height": 32
+        },
+        "road-3": {
+          "x": 96,
+          "y": 32,
+          "width": 32,
+          "height": 32
+        },
+        "water-0": {
+          "x": 0,
+          "y": 64,
+          "width": 32,
+          "height": 32
+        },
+        "water-1": {
+          "x": 32,
+          "y": 64,
+          "width": 32,
+          "height": 32
+        },
+        "water-2": {
+          "x": 64,
+          "y": 64,
+          "width": 32,
+          "height": 32
+        },
+        "water-3": {
+          "x": 96,
+          "y": 64,
+          "width": 32,
+          "height": 32
+        },
+        "soil-0": {
+          "x": 0,
+          "y": 96,
+          "width": 32,
+          "height": 32
+        },
+        "soil-1": {
+          "x": 32,
+          "y": 96,
+          "width": 32,
+          "height": 32
+        },
+        "soil-2": {
+          "x": 64,
+          "y": 96,
+          "width": 32,
+          "height": 32
+        },
+        "soil-3": {
+          "x": 96,
+          "y": 96,
+          "width": 32,
+          "height": 32
+        }
+      }
+    },
+    "nature": {
+      "file": "nature.png",
+      "width": 576,
+      "height": 96,
+      "sourceTileSize": 48,
+      "scale": 2,
+      "frames": {
+        "small-tree": {
+          "x": 0,
+          "y": 0,
+          "width": 96,
+          "height": 96
+        },
+        "big-tree": {
+          "x": 96,
+          "y": 0,
+          "width": 96,
+          "height": 96
+        },
+        "bush": {
+          "x": 192,
+          "y": 0,
+          "width": 96,
+          "height": 96
+        },
+        "apple-tree": {
+          "x": 288,
+          "y": 0,
+          "width": 96,
+          "height": 96
+        },
+        "cherry": {
+          "x": 384,
+          "y": 0,
+          "width": 96,
+          "height": 96
+        },
+        "maple": {
+          "x": 480,
+          "y": 0,
+          "width": 96,
+          "height": 96
+        }
+      }
+    },
+    "roofs": {
+      "file": "roofs.png",
+      "width": 576,
+      "height": 96,
+      "sourceTileSize": 48,
+      "scale": 2,
+      "frames": {
+        "birdhouse": {
+          "x": 0,
+          "y": 0,
+          "width": 96,
+          "height": 96
+        },
+        "deluxe-house": {
+          "x": 96,
+          "y": 0,
+          "width": 96,
+          "height": 96
+        },
+        "tree-house": {
+          "x": 192,
+          "y": 0,
+          "width": 96,
+          "height": 96
+        },
+        "color-house": {
+          "x": 288,
+          "y": 0,
+          "width": 96,
+          "height": 96
+        },
+        "hatchery": {
+          "x": 384,
+          "y": 0,
+          "width": 96,
+          "height": 96
+        },
+        "shop": {
+          "x": 480,
+          "y": 0,
+          "width": 96,
+          "height": 96
+        }
+      }
+    },
+    "details": {
+      "file": "details.png",
+      "width": 576,
+      "height": 96,
+      "sourceTileSize": 48,
+      "scale": 2,
+      "frames": {
+        "flowers": {
+          "x": 0,
+          "y": 0,
+          "width": 96,
+          "height": 96
+        },
+        "pond-plants": {
+          "x": 96,
+          "y": 0,
+          "width": 96,
+          "height": 96
+        },
+        "scatter": {
+          "x": 192,
+          "y": 0,
+          "width": 96,
+          "height": 96
+        },
+        "feature": {
+          "x": 288,
+          "y": 0,
+          "width": 96,
+          "height": 96
+        },
+        "edge": {
+          "x": 384,
+          "y": 0,
+          "width": 96,
+          "height": 96
+        },
+        "accent": {
+          "x": 480,
+          "y": 0,
+          "width": 96,
+          "height": 96
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "frameWidth": 48,
+  "frameHeight": 48,
+  "frames": [
+    "idle",
+    "blink",
+    "walkA",
+    "walkB",
+    "flapA",
+    "flapB",
+    "preen",
+    "sleep"
+  ],
+  "anchor": {
+    "x": 24,
+    "y": 44
+  },
+  "birds": [
+    "budgie-green",
+    "budgie-sky",
+    "budgie-hagoromo",
+    "budgie-albino",
+    "budgie-golden",
+    "lovebird-green",
+    "lovebird-yellow",
+    "lovebird-ink-silver",
+    "lovebird-violet-isabel",
+    "lovebird-turquoise-isabel",
+    "cockatiel-grey",
+    "cockatiel-lutino",
+    "cockatiel-pearl",
+    "cockatiel-charcoal",
+    "cockatiel-pied",
+    "conure-green",
+    "conure-pineapple",
+    "conure-moon",
+    "conure-turquoise",
+    "conure-suncheek",
+    "monk-green",
+    "monk-blue",
+    "monk-yellow",
+    "monk-violet",
+    "monk-white"
+  ]
+}

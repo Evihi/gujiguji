@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "file": "atlas.png",
+  "width": 256,
+  "height": 96,
+  "scaleMode": "nearest",
+  "scale": 1,
+  "original": true,
+  "reviewStatus": "engineering-unreviewed",
+  "frames": {
+    "floor-oak": {
+      "x": 0,
+      "y": 0,
+      "width": 32,
+      "height": 32
+    },
+    "floor-pine": {
+      "x": 32,
+      "y": 0,
+      "width": 32,
+      "height": 32
+    },
+    "floor-cherry": {
+      "x": 64,
+      "y": 0,
+      "width": 32,
+      "height": 32
+    },
+    "wall-cream": {
+      "x": 96,
+      "y": 0,
+      "width": 32,
+      "height": 32
+    },
+    "wall-sage": {
+      "x": 128,
+      "y": 0,
+      "width": 32,
+      "height": 32
+    },
+    "wall-blue": {
+      "x": 160,
+      "y": 0,
+      "width": 32,
+      "height": 32
+    },
+    "door": {
+      "x": 192,
+      "y": 0,
+      "width": 32,
+      "height": 32
+    },
+    "spring-window": {
+      "x": 0,
+      "y": 32,
+      "width": 64,
+      "height": 64
+    },
+    "summer-window": {
+      "x": 64,
+      "y": 32,
+      "width": 64,
+      "height": 64
+    },
+    "autumn-window": {
+      "x": 128,
+      "y": 32,
+      "width": 64,
+      "height": 64
+    },
+    "winter-window": {
+      "x": 192,
+      "y": 32,
+      "width": 64,
+      "height": 64
+    }
+  }
+}

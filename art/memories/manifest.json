@@ -1,0 +1,265 @@
+{
+  "version": 1,
+  "source": "src/art/memorySprites.ts",
+  "generator": "scripts/generate-memory-art.ts",
+  "license": "Original project engineering pixel art; no external source images",
+  "reviewStatus": "engineering-art-pending-human-review",
+  "containsBirdArtwork": false,
+  "scaleMode": "nearest",
+  "nativeWidth": 128,
+  "nativeHeight": 96,
+  "width": 256,
+  "height": 192,
+  "scale": 2,
+  "anchor": {
+    "birdX": 32,
+    "birdY": 64,
+    "secondBirdX": 128,
+    "secondBirdY": 64,
+    "birdWidth": 96,
+    "birdHeight": 96,
+    "units": "export-pixels",
+    "origin": "top-left"
+  },
+  "templates": {
+    "spring": {
+      "file": "/art/memories/spring.png",
+      "title": "樱花初逢",
+      "width": 256,
+      "height": 192,
+      "scale": 2,
+      "anchor": {
+        "birdX": 32,
+        "birdY": 64,
+        "secondBirdX": 128,
+        "secondBirdY": 64,
+        "birdWidth": 96,
+        "birdHeight": 96,
+        "units": "export-pixels",
+        "origin": "top-left"
+      },
+      "sha256": "d3338c75a5ab60653280c4757e40a1f76dc8cc9f3925f91ee396503a6803ae91",
+      "bytes": 1758
+    },
+    "summer": {
+      "file": "/art/memories/summer.png",
+      "title": "荷塘夏日",
+      "width": 256,
+      "height": 192,
+      "scale": 2,
+      "anchor": {
+        "birdX": 32,
+        "birdY": 64,
+        "secondBirdX": 128,
+        "secondBirdY": 64,
+        "birdWidth": 96,
+        "birdHeight": 96,
+        "units": "export-pixels",
+        "origin": "top-left"
+      },
+      "sha256": "57d495ac3ad8d2998006f8b81ba93955eba95a884ac5fb42389d0e949493f490",
+      "bytes": 1750
+    },
+    "autumn": {
+      "file": "/art/memories/autumn.png",
+      "title": "金羽丰收",
+      "width": 256,
+      "height": 192,
+      "scale": 2,
+      "anchor": {
+        "birdX": 32,
+        "birdY": 64,
+        "secondBirdX": 128,
+        "secondBirdY": 64,
+        "birdWidth": 96,
+        "birdHeight": 96,
+        "units": "export-pixels",
+        "origin": "top-left"
+      },
+      "sha256": "5051f860f2ebbbeb20bc343dc744cd58716aa70c8dd9f8a5f7355a0a63355189",
+      "bytes": 1811
+    },
+    "winter": {
+      "file": "/art/memories/winter.png",
+      "title": "暖巢初雪",
+      "width": 256,
+      "height": 192,
+      "scale": 2,
+      "anchor": {
+        "birdX": 32,
+        "birdY": 64,
+        "secondBirdX": 128,
+        "secondBirdY": 64,
+        "birdWidth": 96,
+        "birdHeight": 96,
+        "units": "export-pixels",
+        "origin": "top-left"
+      },
+      "sha256": "391cce2c3e2161b9efd450aa7d26d84e587ed55e7784d387b84c1604dd214280",
+      "bytes": 1659
+    },
+    "adventure": {
+      "file": "/art/memories/adventure.png",
+      "title": "并肩启程",
+      "width": 256,
+      "height": 192,
+      "scale": 2,
+      "anchor": {
+        "birdX": 32,
+        "birdY": 64,
+        "secondBirdX": 128,
+        "secondBirdY": 64,
+        "birdWidth": 96,
+        "birdHeight": 96,
+        "units": "export-pixels",
+        "origin": "top-left"
+      },
+      "sha256": "67554eef8ce839d11c311a9b9c1f5f967d5efb5bd6209a632c43cc85abe4127b",
+      "bytes": 1472
+    },
+    "skill": {
+      "file": "/art/memories/skill.png",
+      "title": "羽光闪耀",
+      "width": 256,
+      "height": 192,
+      "scale": 2,
+      "anchor": {
+        "birdX": 32,
+        "birdY": 64,
+        "secondBirdX": 128,
+        "secondBirdY": 64,
+        "birdWidth": 96,
+        "birdHeight": 96,
+        "units": "export-pixels",
+        "origin": "top-left"
+      },
+      "sha256": "7c57f6f9b88b15d9035d3af6bf9af37e848733b9332b0f329240decf2ecc13b9",
+      "bytes": 1445
+    },
+    "friend": {
+      "file": "/art/memories/friend.png",
+      "title": "双栖之约",
+      "width": 256,
+      "height": 192,
+      "scale": 2,
+      "anchor": {
+        "birdX": 32,
+        "birdY": 64,
+        "secondBirdX": 128,
+        "secondBirdY": 64,
+        "birdWidth": 96,
+        "birdHeight": 96,
+        "units": "export-pixels",
+        "origin": "top-left"
+      },
+      "sha256": "28a8cbefc02a282e7ffacd10f3d41f37e110c704346756a738fb7d70eaee5371",
+      "bytes": 1431
+    },
+    "garden": {
+      "file": "/art/memories/garden.png",
+      "title": "花园来信",
+      "width": 256,
+      "height": 192,
+      "scale": 2,
+      "anchor": {
+        "birdX": 32,
+        "birdY": 64,
+        "secondBirdX": 128,
+        "secondBirdY": 64,
+        "birdWidth": 96,
+        "birdHeight": 96,
+        "units": "export-pixels",
+        "origin": "top-left"
+      },
+      "sha256": "ff4616ad42f663251ba80537a63ca2d3cadc353453435ad3e078b334cb7a4425",
+      "bytes": 1692
+    },
+    "feed": {
+      "file": "/art/memories/feed.png",
+      "title": "小碗时光",
+      "width": 256,
+      "height": 192,
+      "scale": 2,
+      "anchor": {
+        "birdX": 32,
+        "birdY": 64,
+        "secondBirdX": 128,
+        "secondBirdY": 64,
+        "birdWidth": 96,
+        "birdHeight": 96,
+        "units": "export-pixels",
+        "origin": "top-left"
+      },
+      "sha256": "5ce9aa9447a7148a51e7772ed1d2b04673cbaf8b58fe2f909d68e382d3e95b49",
+      "bytes": 1400
+    },
+    "indoor": {
+      "file": "/art/memories/indoor.png",
+      "title": "窗灯暖语",
+      "width": 256,
+      "height": 192,
+      "scale": 2,
+      "anchor": {
+        "birdX": 32,
+        "birdY": 64,
+        "secondBirdX": 128,
+        "secondBirdY": 64,
+        "birdWidth": 96,
+        "birdHeight": 96,
+        "units": "export-pixels",
+        "origin": "top-left"
+      },
+      "sha256": "428b962281645e25b20dab4e8742011d515c3f512d69edfe67c1b5e7b14ee77e",
+      "bytes": 1478
+    },
+    "level": {
+      "file": "/art/memories/level.png",
+      "title": "成长星徽",
+      "width": 256,
+      "height": 192,
+      "scale": 2,
+      "anchor": {
+        "birdX": 32,
+        "birdY": 64,
+        "secondBirdX": 128,
+        "secondBirdY": 64,
+        "birdWidth": 96,
+        "birdHeight": 96,
+        "units": "export-pixels",
+        "origin": "top-left"
+      },
+      "sha256": "335f3e5d28fd51b514260eb550c4873bd55a554d5723fee84e816b49c5068be9",
+      "bytes": 1879
+    },
+    "cycle": {
+      "file": "/art/memories/cycle.png",
+      "title": "四季相伴",
+      "width": 256,
+      "height": 192,
+      "scale": 2,
+      "anchor": {
+        "birdX": 32,
+        "birdY": 64,
+        "secondBirdX": 128,
+        "secondBirdY": 64,
+        "birdWidth": 96,
+        "birdHeight": 96,
+        "units": "export-pixels",
+        "origin": "top-left"
+      },
+      "sha256": "874eb6b2649fdc042a997c10ae1018ee0e180253ee7f5da697824a3b857ad08e",
+      "bytes": 1586
+    }
+  },
+  "contactSheet": {
+    "file": "/art/memories/contact-sheet.png",
+    "width": 1024,
+    "height": 576,
+    "sha256": "c96f2d61d325983e8d082a3e68c78c128d4b9b55d80d1346aca1ee3f25d82281"
+  },
+  "protectedAssets": {
+    "files": 198,
+    "sha256": "4945ae6b8e706dc0d262f74105c71bb47a23d4f250948a6c6c727e73f7cb01dd",
+    "unchanged": true
+  }
+}

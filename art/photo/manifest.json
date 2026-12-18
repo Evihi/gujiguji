@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "source": "src/art/photoFrames.ts",
+  "generator": "scripts/generate-photo-art.ts",
+  "license": "Original project engineering pixel art; no external source images",
+  "reviewStatus": "engineering-art-pending-human-review",
+  "containsBirdArtwork": false,
+  "scaleMode": "nearest",
+  "nativeWidth": 128,
+  "nativeHeight": 96,
+  "width": 256,
+  "height": 192,
+  "scale": 2,
+  "safeRect": {
+    "x": 24,
+    "y": 24,
+    "width": 208,
+    "height": 144
+  },
+  "slice": 24,
+  "frames": {
+    "spring": {
+      "file": "/art/photo/spring.png",
+      "title": "春日花瓣",
+      "width": 256,
+      "height": 192,
+      "slice": 24,
+      "safeRect": {
+        "x": 24,
+        "y": 24,
+        "width": 208,
+        "height": 144
+      },
+      "sha256": "77c2555b29ac6d863b18b46421d9241d5ff0d073e811fadf6bb77fc3a17e1001",
+      "bytes": 899
+    },
+    "summer": {
+      "file": "/art/photo/summer.png",
+      "title": "夏日清凉",
+      "width": 256,
+      "height": 192,
+      "slice": 24,
+      "safeRect": {
+        "x": 24,
+        "y": 24,
+        "width": 208,
+        "height": 144
+      },
+      "sha256": "75b1f6e62f6d278bc5f681e305e4a507a815e9cad75d6a5dc0708fb0e2d4afe8",
+      "bytes": 885
+    },
+    "autumn": {
+      "file": "/art/photo/autumn.png",
+      "title": "秋日落叶",
+      "width": 256,
+      "height": 192,
+      "slice": 24,
+      "safeRect": {
+        "x": 24,
+        "y": 24,
+        "width": 208,
+        "height": 144
+      },
+      "sha256": "bcc1411b227309d7f52ce1c698214d591fbaba9f3aab33198d7ef37a05da1a5c",
+      "bytes": 970
+    },
+    "winter": {
+      "file": "/art/photo/winter.png",
+      "title": "冬日雪花",
+      "width": 256,
+      "height": 192,
+      "slice": 24,
+      "safeRect": {
+        "x": 24,
+        "y": 24,
+        "width": 208,
+        "height": 144
+      },
+      "sha256": "e37aa95f990a75d49a7a542216cb4d4454884dd5558c1d144b086aef06cdd6ab",
+      "bytes": 1024
+    },
+    "wood": {
+      "file": "/art/photo/wood.png",
+      "title": "木质田园",
+      "width": 256,
+      "height": 192,
+      "slice": 24,
+      "safeRect": {
+        "x": 24,
+        "y": 24,
+        "width": 208,
+        "height": 144
+      },
+      "sha256": "b5e9dd56bdd013b1ecfe0a8a65d3adaf9509fd2029da83078bdaa375d7d78d60",
+      "bytes": 781
+    },
+    "feather": {
+      "file": "/art/photo/feather.png",
+      "title": "羽毛纪念",
+      "width": 256,
+      "height": 192,
+      "slice": 24,
+      "safeRect": {
+        "x": 24,
+        "y": 24,
+        "width": 208,
+        "height": 144
+      },
+      "sha256": "24ca1d0089efad38e029101ecae8a1c2d9a33bf16b4e91554ca2d792e653bb50",
+      "bytes": 1095
+    },
+    "stars": {
+      "file": "/art/photo/stars.png",
+      "title": "星空夜晚",
+      "width": 256,
+      "height": 192,
+      "slice": 24,
+      "safeRect": {
+        "x": 24,
+        "y": 24,
+        "width": 208,
+        "height": 144
+      },
+      "sha256": "dc26b09eb9ec1771b6cc88e07b253922063c7753b1bc3dfb1d89f0443c6d1ae1",
+      "bytes": 969
+    },
+    "plain": {
+      "file": "/art/photo/plain.png",
+      "title": "简洁无边框",
+      "width": 256,
+      "height": 192,
+      "slice": 24,
+      "safeRect": {
+        "x": 24,
+        "y": 24,
+        "width": 208,
+        "height": 144
+      },
+      "sha256": "ef58c9f85c4dd5bf843466dffb5c06114c7286fa4d11f19191367e468799e2a7",
+      "bytes": 270
+    }
+  },
+  "signs": {
+    "wood": {
+      "file": "/art/photo/sign-wood.png",
+      "width": 128,
+      "height": 96,
+      "textRect": {
+        "x": 10,
+        "y": 15,
+        "width": 44,
+        "height": 13
+      },
+      "textRectUnits": "native-64x48",
+      "sha256": "d833f5aa6270708be95d91c0904f52ea58312f61977d70b96fd8b6b8a4f2abcb",
+      "bytes": 353
+    },
+    "flower": {
+      "file": "/art/photo/sign-flower.png",
+      "width": 128,
+      "height": 96,
+      "textRect": {
+        "x": 10,
+        "y": 15,
+        "width": 44,
+        "height": 13
+      },
+      "textRectUnits": "native-64x48",
+      "sha256": "6035c11de716a058770e4d38c66b8acdb82ef9d02ab535c202e2a385fb61a987",
+      "bytes": 470
+    },
+    "feather": {
+      "file": "/art/photo/sign-feather.png",
+      "width": 128,
+      "height": 96,
+      "textRect": {
+        "x": 10,
+        "y": 15,
+        "width": 44,
+        "height": 13
+      },
+      "textRectUnits": "native-64x48",
+      "sha256": "ea5518ff40e86b164d2b6bb29bf9b462f3ecfa29cb525e4f17d0ab74d3c53427",
+      "bytes": 535
+    },
+    "warm": {
+      "file": "/art/photo/sign-warm.png",
+      "width": 128,
+      "height": 96,
+      "textRect": {
+        "x": 10,
+        "y": 15,
+        "width": 44,
+        "height": 13
+      },
+      "textRectUnits": "native-64x48",
+      "sha256": "5806d9f2754d8c6c8f3e615ba198bba475d5178be64a5038506fea4e3e40bb4f",
+      "bytes": 451
+    }
+  },
+  "contactSheet": {
+    "file": "/art/photo/contact-sheet.png",
+    "width": 1024,
+    "height": 480,
+    "sha256": "43ec168b7c5d8ce880febe360b06a18b5a1b86993d77f86e61b0665dcab7c3f6"
+  },
+  "protectedAssets": {
+    "files": 212,
+    "sha256": "1bfe4bc4ef846a57763a7b179669a9c8532c2f10bc778d0af7dd8f80770c7334",
+    "unchanged": true
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "status": "engineering-unreviewed",
+  "origin": "Original deterministic additive synthesis by this project. No commercial music, external recordings, samples, or generated vendor music used.",
+  "generator": "scripts/generate-season-music.ts",
+  "randomSeed": null,
+  "seedExplanation": "No random generator; fixed original motif, chord, orchestration and bar-index rules are the complete reproducible source.",
+  "format": "PCM WAV mono 22050 Hz 16-bit",
+  "tracks": [
+    {
+      "name": "spring-day",
+      "seconds": 64,
+      "bytes": 2822444,
+      "rms": 0.032603309668376046,
+      "peak": 0.14727783203125,
+      "seam": 0,
+      "maxAdjacent": 0.02642822265625,
+      "above4kHzEnergyRatio": 4.6856921000677407e-8,
+      "description": "C 大调主题；日间柔笛、拨弦分解和弦、低音与和声垫；夜间改钟琴并稀疏旋律",
+      "sha256": "e6f8fb96425da55e721d29363309ca5c2a3da79470ca31e0f47b6892e2607111"
+    },
+    {
+      "name": "spring-night",
+      "seconds": 64,
+      "bytes": 2822444,
+      "rms": 0.021449216605405264,
+      "peak": 0.107208251953125,
+      "seam": 0,
+      "maxAdjacent": 0.02899169921875,
+      "above4kHzEnergyRatio": 6.733921671435464e-8,
+      "description": "C 大调主题；日间柔笛、拨弦分解和弦、低音与和声垫；夜间改钟琴并稀疏旋律",
+      "sha256": "162951d9f5ddaf059fce943c42e3529364cc250afacb14ed1972643c6bbc8ada"
+    },
+    {
+      "name": "summer-day",
+      "seconds": 64,
+      "bytes": 2822444,
+      "rms": 0.028058178845687464,
+      "peak": 0.141571044921875,
+      "seam": 0,
+      "maxAdjacent": 0.044525146484375,
+      "above4kHzEnergyRatio": 9.642361734392504e-8,
+      "description": "D 大调主题；日间暖吉他、流动分解和弦；夜间钟琴、长音垫与稀疏低音",
+      "sha256": "f7913de73555235c9399043f4efff69844910c02e99650a913e8c36cead99efc"
+    },
+    {
+      "name": "summer-night",
+      "seconds": 64,
+      "bytes": 2822444,
+      "rms": 0.022161893419582458,
+      "peak": 0.11553955078125,
+      "seam": 0,
+      "maxAdjacent": 0.0323486328125,
+      "above4kHzEnergyRatio": 6.241359338787857e-8,
+      "description": "D 大调主题；日间暖吉他、流动分解和弦；夜间钟琴、长音垫与稀疏低音",
+      "sha256": "c1735f9c318af4f9b6b24cacfd16d48cdd832659f6367251b9c4997b9748d470"
+    },
+    {
+      "name": "autumn-day",
+      "seconds": 64,
+      "bytes": 2822444,
+      "rms": 0.03528301057575943,
+      "peak": 0.136749267578125,
+      "seam": 0,
+      "maxAdjacent": 0.02838134765625,
+      "above4kHzEnergyRatio": 3.401606110097133e-8,
+      "description": "A 调式主题；日间柔簧管、拨弦及暖和声；夜间钟琴与留白短句",
+      "sha256": "779b9aa3c124fc7b65d39cd95e0b91eae6df4430f31009ea4ba8919194edbf57"
+    },
+    {
+      "name": "autumn-night",
+      "seconds": 64,
+      "bytes": 2822444,
+      "rms": 0.02173850791186266,
+      "peak": 0.11376953125,
+      "seam": 0,
+      "maxAdjacent": 0.019287109375,
+      "above4kHzEnergyRatio": 6.111375262799968e-8,
+      "description": "A 调式主题；日间柔簧管、拨弦及暖和声；夜间钟琴与留白短句",
+      "sha256": "e178da9cde5eadfccff5f40df125cfea8ac9f242cab25f3fae549406e6de79dd"
+    },
+    {
+      "name": "winter-day",
+      "seconds": 64,
+      "bytes": 2822444,
+      "rms": 0.028016892972263212,
+      "peak": 0.134490966796875,
+      "seam": 0,
+      "maxAdjacent": 0.03680419921875,
+      "above4kHzEnergyRatio": 8.682533882965582e-8,
+      "description": "F 大调主题；日间钟琴与柔和弦；夜间柔笛、缓长和声与稀疏低音",
+      "sha256": "3a8288e1148afba694779a671b28006c13c3ce7b7d881ab485b4ca1db28db8ed"
+    },
+    {
+      "name": "winter-night",
+      "seconds": 64,
+      "bytes": 2822444,
+      "rms": 0.025793789474246855,
+      "peak": 0.1114501953125,
+      "seam": 0,
+      "maxAdjacent": 0.02752685546875,
+      "above4kHzEnergyRatio": 4.6614790874037724e-8,
+      "description": "F 大调主题；日间钟琴与柔和弦；夜间柔笛、缓长和声与稀疏低音",
+      "sha256": "dd31ac745b43366a3787c9a8895564b921548e812efd08acc7d8f67a2c67625f"
+    }
+  ]
+}

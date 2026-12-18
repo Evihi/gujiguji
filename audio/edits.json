@@ -1,0 +1,82 @@
+[
+  {
+    "id": "conure",
+    "start": 20.49451247165533,
+    "seconds": 0.72,
+    "inputSeconds": 28.16,
+    "gain": 4.887212649358906,
+    "sourceSha256": "f7d06e2155a8b227accd5269e7e6f1e234f787305c6e03f25258a07719bdff99"
+  },
+  {
+    "id": "cockatiel",
+    "start": 3.5228117913832198,
+    "seconds": 0.72,
+    "inputSeconds": 7.753786848072562,
+    "gain": 3.6990296852476066,
+    "sourceSha256": "7c58011018265fde0aaf48ae9aea6c207e21dc565ca4b23ec43c38321f5f91c7"
+  },
+  {
+    "id": "monk",
+    "start": 1.3170068027210884,
+    "seconds": 0.72,
+    "inputSeconds": 2.693968253968254,
+    "gain": 2.405051417667695,
+    "sourceSha256": "d55c25f2be7bc18719edd4d38a0286b3441edb2458cd467a4c968cdd7fed3563"
+  },
+  {
+    "id": "lovebird",
+    "start": 4.923809523809524,
+    "seconds": 0.72,
+    "inputSeconds": 6.086530612244898,
+    "gain": 1.6024688322761524,
+    "sourceSha256": "6b791e8f519cc4a44095f9cfcdbd0241c0aaa130c865840c20feec743996eeba"
+  },
+  {
+    "id": "budgie",
+    "start": 11.551020408163266,
+    "seconds": 0.72,
+    "inputSeconds": 40.47560090702948,
+    "gain": 1.7663376572386515,
+    "sourceSha256": "9721a5f72198c8b9820b8f1e5a700eaf2df46b2ebf9c6815d2e65dff374b96f3"
+  },
+  {
+    "id": "seed",
+    "start": 0.7271655328798186,
+    "seconds": 0.48,
+    "inputSeconds": 2.521859410430839,
+    "gain": 3.1216673627573197,
+    "sourceSha256": "2150304fd11acf88f82fca6709997fe145edf096c1ddc378b7afd8e4da68a4c8"
+  },
+  {
+    "id": "apple",
+    "start": 0.8963265306122449,
+    "seconds": 0.48,
+    "inputSeconds": 1.965124716553288,
+    "gain": 6.141508660408199,
+    "sourceSha256": "95a330ee74e126ed2578488fdc97869362620fbff17e3c04ab8b440ffffe975c"
+  },
+  {
+    "id": "corn",
+    "start": 3.990113378684807,
+    "seconds": 0.48,
+    "inputSeconds": 13,
+    "gain": 4.8522636721453365,
+    "sourceSha256": "80d38466b9f25d0c224a88ba42be5d94023ff87790b2d0c5769a269d45b6a846"
+  },
+  {
+    "id": "peanut",
+    "start": 0.05800453514739229,
+    "seconds": 0.28,
+    "inputSeconds": 3.1979591836734693,
+    "gain": 4.914465565210766,
+    "sourceSha256": "a12bfbbd8fed642cb33b774137349d3b19347a5568dbf8147c409dc4e12478a4"
+  },
+  {
+    "id": "millet",
+    "start": 12.409478458049886,
+    "seconds": 0.48,
+    "inputSeconds": 12.894285714285715,
+    "gain": 2.492915187733564,
+    "sourceSha256": "97f26d518f1f66567aacb348e882523b11bbb2c6f48ae5aaa25658d02874b735"
+  }
+]

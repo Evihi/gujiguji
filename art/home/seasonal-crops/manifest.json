@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "source": "src/art/seasonCropSprites.ts",
+  "license": "Original project engineering pixel art",
+  "reviewStatus": "engineering-art-pending-human-review",
+  "cellSize": 64,
+  "logicalSize": 32,
+  "scaleMode": "nearest",
+  "stages": 4,
+  "columns": [
+    "tulip",
+    "spring-berry",
+    "watermelon",
+    "blueberry",
+    "pumpkin",
+    "grape",
+    "plum-blossom",
+    "holly"
+  ],
+  "seedColumns": [
+    "millet",
+    "sunflower",
+    "flowers",
+    "corn",
+    "strawberry",
+    "apple",
+    "tulip",
+    "spring-berry",
+    "watermelon",
+    "blueberry",
+    "pumpkin",
+    "grape",
+    "plum-blossom",
+    "holly"
+  ],
+  "files": {
+    "crops.png": {
+      "sha256": "c32d47880a7ecf78be8e91ee2c9d967bf427621585963d6af610edfd727062b9",
+      "bytes": 5277
+    },
+    "seeds.png": {
+      "sha256": "f474262e51947be118c495eed414e9e9564e467c4bacd061168cee55f8b5eefb",
+      "bytes": 2196
+    },
+    "preview.png": {
+      "sha256": "46c262c7d1aead6eb4ae06ccef75291cca150b64cfd9b326a04595beda24ac20",
+      "bytes": 7185
+    }
+  }
+}

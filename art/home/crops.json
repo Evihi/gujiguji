@@ -1,0 +1,12 @@
+{
+  "cellSize": 64,
+  "columns": [
+    "millet",
+    "sunflower",
+    "flowers",
+    "corn",
+    "strawberry",
+    "apple"
+  ],
+  "stages": 4
+}

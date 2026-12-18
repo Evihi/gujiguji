@@ -1,0 +1,244 @@
+{
+  "frames": {
+    "birdhouse": {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96
+    },
+    "deluxe-house": {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96
+    },
+    "tree-house": {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96
+    },
+    "color-house": {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96
+    },
+    "swing": {
+      "x": 384,
+      "y": 0,
+      "width": 96,
+      "height": 96
+    },
+    "double-swing": {
+      "x": 480,
+      "y": 0,
+      "width": 96,
+      "height": 96
+    },
+    "climbing-frame": {
+      "x": 576,
+      "y": 0,
+      "width": 96,
+      "height": 96
+    },
+    "perch": {
+      "x": 672,
+      "y": 0,
+      "width": 96,
+      "height": 96
+    },
+    "bell": {
+      "x": 0,
+      "y": 96,
+      "width": 96,
+      "height": 96
+    },
+    "rope": {
+      "x": 96,
+      "y": 96,
+      "width": 96,
+      "height": 96
+    },
+    "ladder": {
+      "x": 192,
+      "y": 96,
+      "width": 96,
+      "height": 96
+    },
+    "food-bowl": {
+      "x": 288,
+      "y": 96,
+      "width": 96,
+      "height": 96
+    },
+    "waterer": {
+      "x": 384,
+      "y": 96,
+      "width": 96,
+      "height": 96
+    },
+    "bath": {
+      "x": 480,
+      "y": 96,
+      "width": 96,
+      "height": 96
+    },
+    "fence": {
+      "x": 576,
+      "y": 96,
+      "width": 96,
+      "height": 96
+    },
+    "stone-path": {
+      "x": 672,
+      "y": 96,
+      "width": 96,
+      "height": 96
+    },
+    "wood-path": {
+      "x": 0,
+      "y": 192,
+      "width": 96,
+      "height": 96
+    },
+    "lamp": {
+      "x": 96,
+      "y": 192,
+      "width": 96,
+      "height": 96
+    },
+    "bench": {
+      "x": 192,
+      "y": 192,
+      "width": 96,
+      "height": 96
+    },
+    "flower-pot": {
+      "x": 288,
+      "y": 192,
+      "width": 96,
+      "height": 96
+    },
+    "sunflowers": {
+      "x": 384,
+      "y": 192,
+      "width": 96,
+      "height": 96
+    },
+    "wildflowers": {
+      "x": 480,
+      "y": 192,
+      "width": 96,
+      "height": 96
+    },
+    "small-tree": {
+      "x": 576,
+      "y": 192,
+      "width": 96,
+      "height": 96
+    },
+    "big-tree": {
+      "x": 672,
+      "y": 192,
+      "width": 96,
+      "height": 96
+    },
+    "bush": {
+      "x": 0,
+      "y": 288,
+      "width": 96,
+      "height": 96
+    },
+    "pond": {
+      "x": 96,
+      "y": 288,
+      "width": 96,
+      "height": 96
+    },
+    "bridge": {
+      "x": 192,
+      "y": 288,
+      "width": 96,
+      "height": 96
+    },
+    "windmill": {
+      "x": 288,
+      "y": 288,
+      "width": 96,
+      "height": 96
+    },
+    "sign": {
+      "x": 384,
+      "y": 288,
+      "width": 96,
+      "height": 96
+    },
+    "table": {
+      "x": 480,
+      "y": 288,
+      "width": 96,
+      "height": 96
+    },
+    "chair": {
+      "x": 576,
+      "y": 288,
+      "width": 96,
+      "height": 96
+    },
+    "rug": {
+      "x": 672,
+      "y": 288,
+      "width": 96,
+      "height": 96
+    },
+    "bookshelf": {
+      "x": 0,
+      "y": 384,
+      "width": 96,
+      "height": 96
+    },
+    "chandelier": {
+      "x": 96,
+      "y": 384,
+      "width": 96,
+      "height": 96
+    },
+    "potted-plant": {
+      "x": 192,
+      "y": 384,
+      "width": 96,
+      "height": 96
+    },
+    "curtain": {
+      "x": 288,
+      "y": 384,
+      "width": 96,
+      "height": 96
+    },
+    "wall-art": {
+      "x": 384,
+      "y": 384,
+      "width": 96,
+      "height": 96
+    },
+    "hatchery": {
+      "x": 480,
+      "y": 384,
+      "width": 96,
+      "height": 96
+    },
+    "shop": {
+      "x": 576,
+      "y": 384,
+      "width": 96,
+      "height": 96
+    },
+    "apple-tree": {
+      "x": 672,
+      "y": 384,
+      "width": 96,
+      "height": 96
+    }
+  }
+}
